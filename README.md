@@ -31,3 +31,9 @@ A hands-on curriculum (levels 1–9) for building subagents, skills, hooks, MCP 
 The same curriculum rebuilt for Frappe: subagents, skills, Claude Code hooks, MCP, workflows, evals and governance, taught against `spice_lite`, a real Frappe v15 clinical app (Patient, Encounter, Observation) tested on PostgreSQL 16, modelled on a spice-style per-country platform. The reference repository is [`AI-SDLC-frappe/`](AI-SDLC-frappe/); the page is built from `content-frappe/modules/` by `node build/build.mjs --edition frappe`. English and Hinglish, with a link to the Java edition.
 
 **View:** https://amreshyadavgit.github.io/artifacts/ai-sdlc-frappe-curriculum.html
+
+## Patient Journey Integration Design
+
+Design for integrating three Frappe apps with an external patient-journey tracking service: a generic inbound FHIR endpoint, an offline nurse screening app and a patient notification app. Covers DocTypes and fields, state machines, security and privacy, test strategy and the log of nine review rounds. Internal hostnames, channel and app names are replaced with placeholders.
+
+**View:** https://amreshyadavgit.github.io/artifacts/patient-journey-integration-design.html
